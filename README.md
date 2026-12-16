@@ -1,6 +1,15 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Chirag Melanta — Partnerships & Curated Distribution at The Whole Truth" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/chirag478">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=BB9AF7&center=true&vCenter=true&width=620&lines=Partnerships+%40+The+Whole+Truth;Building+THE+WHOLE+CD;Turning+spreadsheets+into+simple+tools;Clean+food.+Clean+code." alt="Typing intro" />
+  </a>
+</p>
+
 ### Hi, I'm Chirag 👋
 
-<!-- Edit this line to introduce yourself the way you like. -->
 I work on partnerships and curated distribution at **[The Whole Truth](https://thewholetruthfoods.com)**, and I build small internal tools that make the team's day-to-day work faster.
 
 #### 🛠️ What I'm building
@@ -24,10 +33,22 @@ I work on partnerships and curated distribution at **[The Whole Truth](https://t
 
 #### 📊 GitHub stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chirag478&show_icons=true&hide_border=true&count_private=true" alt="Chirag's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chirag478&layout=compact&hide_border=true" alt="Top languages" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chirag478&show_icons=true&hide_border=true&count_private=true&theme=tokyonight" alt="Chirag's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chirag478&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=chirag478&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+#### 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chirag478/chirag478/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chirag478/chirag478/output/snake.svg" />
+  <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/chirag478/chirag478/output/snake-dark.svg" />
+</picture>
 
 #### 📫 Find me
 

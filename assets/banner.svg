@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Chirag Melanta — Partnerships and Curated Distribution at The Whole Truth">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#161b33"/>
+      <stop offset="1" stop-color="#1a1b27"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.5" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#73daca"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#73daca" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#73daca" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#c0caf5" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#dots)"/>
+  <circle cx="1010" cy="70" r="220" fill="url(#glow1)">
+    <animate attributeName="cx" values="1010;940;1010" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="190" cy="260" r="200" fill="url(#glow2)">
+    <animate attributeName="cy" values="260;210;260" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="80" y="128" font-size="64" font-weight="800" fill="#c0caf5" letter-spacing="-1">Chirag Melanta</text>
+    <rect x="82" y="150" width="140" height="5" rx="2.5" fill="url(#accent)">
+      <animate attributeName="width" values="0;140" dur="1.2s" fill="freeze"/>
+    </rect>
+    <text x="80" y="200" font-size="26" font-weight="500" fill="#a9b1d6">Partnerships &amp; Curated Distribution · The Whole Truth</text>
+    <text x="80" y="240" font-size="20" fill="#565f89">Building internal tools that turn spreadsheets into simple apps</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#7aa2f7" fill-opacity="0.55" text-anchor="end">
+    <text x="1120" y="236">&lt;/&gt; THE WHOLE CD</text>
+    <text x="1120" y="262" fill="#73daca">in production</text>
+  </g>
+</svg>

@@ -22,7 +22,14 @@ I work on partnerships and curated distribution at **[The Whole Truth](https://t
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat&logo=googlesheets&logoColor=white)
 
+#### 📊 GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chirag478&show_icons=true&hide_border=true&count_private=true" alt="Chirag's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chirag478&layout=compact&hide_border=true" alt="Top languages" />
+</p>
+
 #### 📫 Find me
 
-<!-- Add your links here, e.g. LinkedIn: [LinkedIn](https://www.linkedin.com/in/your-handle) -->
+- 💼 [LinkedIn](https://www.linkedin.com/in/chiragmelanta/)
 - 🌐 [thewholetruthfoods.com](https://thewholetruthfoods.com)

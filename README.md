@@ -42,6 +42,18 @@ I work on partnerships and curated distribution at **[The Whole Truth](https://t
   <img src="https://streak-stats.demolab.com?user=chirag478&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
+#### 🏙️ My year in 3D
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chirag478/chirag478/output/3d/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chirag478/chirag478/output/3d/profile-green-animate.svg" />
+  <img alt="3D skyline of my contributions" src="https://raw.githubusercontent.com/chirag478/chirag478/output/3d/profile-night-rainbow.svg" />
+</picture>
+
+#### 📈 Activity
+
+<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=chirag478&theme=tokyo-night&hide_border=true&area=true&custom_title=Daily%20contributions" />
+
 #### 🐍 Contribution snake
 
 <picture>
